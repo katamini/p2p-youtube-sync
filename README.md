@@ -18,7 +18,7 @@ Visit the live demo: [https://katamini.github.io/p2p-youtube-sync/](https://kata
 ## How It Works
 
 1. **Create a Room**: Open the app and a unique room ID is generated automatically
-2. **Share the URL**: Copy the URL (with `?room=xxxxx`) to share with others
+2. **Share the URL**: Copy the URL (with `?id=xxxxx`) to share with others
 3. **Add a Video**: Paste a YouTube URL or video ID in the input field (or drag & drop)
 4. **Enjoy Together**: All peers in the room will see the same video, synchronized
 
@@ -34,7 +34,7 @@ Visit the live demo: [https://katamini.github.io/p2p-youtube-sync/](https://kata
 
 ### As a Participant (Joining a Room)
 
-1. Open the shared URL (e.g., `https://katamini.github.io/p2p-youtube-sync/?room=abc123`)
+1. Open the shared URL (e.g., `https://katamini.github.io/p2p-youtube-sync/?id=abc123`)
 2. Wait for the host or other peers to load a video
 3. Enjoy synchronized playback with everyone
 
