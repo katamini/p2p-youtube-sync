@@ -1,4 +1,4 @@
-import { joinRoom } from 'https://cdn.jsdelivr.net/npm/trystero@0.19.3/+esm';
+import { joinRoom } from 'https://esm.run/trystero';
 
 // Application state
 const state = {
@@ -13,7 +13,7 @@ const state = {
 // Initialize room from URL or create new one
 function initRoom() {
     const urlParams = new URLSearchParams(window.location.search);
-    let roomId = urlParams.get('room');
+    let roomId = urlParams.get('id');
     
     if (!roomId) {
         // Generate a random room ID
@@ -21,7 +21,7 @@ function initRoom() {
         state.isHost = true;
         
         // Update URL without page reload
-        const newUrl = `${window.location.pathname}?room=${roomId}`;
+        const newUrl = `${window.location.pathname}?id=${roomId}`;
         window.history.pushState({}, '', newUrl);
     }
     
